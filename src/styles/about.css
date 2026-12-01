@@ -1,0 +1,120 @@
+.about-section {
+  padding: 55px 7%;
+}
+.about-section h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 25px;
+  color: var(--text-main);
+  letter-spacing: -1px;
+}
+.about-section h2 {
+  font-size: 25px;
+  font-weight: 700;
+  margin: 42px 0 16px;
+  color: var(--text-main);
+}
+.about-section p {
+  color: var(--text-soft);
+  line-height: 1.9;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+.about-section ul {
+  margin-left: 22px;
+  margin-bottom: 25px;
+  color: var(--text-soft);
+  line-height: 1.9;
+}
+.about-section ul ul {
+  margin-top: 8px;
+  margin-left: 20px;
+  font-size: 15px;
+  list-style-type: circle;
+}
+.about-section li {
+  padding-left: 5px;
+  margin-bottom: 12px;
+}
+.about-section li strong, .about-section li b {
+  color: var(--text-main);
+}
+.about-section > p:first-of-type {
+  font-size: 17px;
+  line-height: 1.8;
+}
+.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 25px 0 35px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--bg-card);
+}
+.stats-table th, .stats-table td {
+  border: 1px solid var(--border-light);
+  padding: 15px 18px;
+  text-align: left;
+  font-size: 15px;
+}
+.stats-table th {
+  background: #8f1722;
+  color: #fff5ed;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+.stats-table tbody tr {
+  transition: background 0.2s ease;
+}
+.stats-table tbody tr:hover {
+  background: var(--bg-surface);
+}
+.stats-table td {
+  color: var(--text-soft);
+}
+.stats-table tfoot td {
+  color: var(--text-muted);
+  font-size: 13px;
+  text-align: center;
+  background: var(--bg-surface);
+}
+.about-section hr {
+  border: none;
+  border-top: 1px solid var(--border-light);
+  margin: 40px 0;
+}
+@media (max-width: 768px) {
+  .about-section {
+    max-width: 100%;
+    margin: 50px auto;
+    padding: 0 22px;
+  }
+  .about-section h1 {
+    font-size: 36px;
+  }
+  .about-section h2 {
+    font-size: 23px;
+  }
+}
+@media (max-width: 600px) {
+  .about-section {
+    margin: 38px auto;
+    padding: 0 18px;
+  }
+  .about-section h1 {
+    font-size: 30px;
+    margin-bottom: 18px;
+  }
+  .about-section h2 {
+    font-size: 21px;
+    margin: 32px 0 13px;
+  }
+  .about-section p, .about-section ul {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  .stats-table th, .stats-table td {
+    padding: 11px 10px;
+    font-size: 13px;
+  }
+}

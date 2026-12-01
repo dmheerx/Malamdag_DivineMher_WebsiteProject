@@ -1,0 +1,104 @@
+.food-section {
+  padding: 58px 7%;
+}
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+.section-heading h2 {
+  font-size: 28px;
+  font-weight: 750;
+  color: var(--text-main);
+}
+.section-heading p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-top: 7px;
+}
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.food-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+.search-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 320px;
+  padding: 12px 15px;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  background: var(--bg-card);
+  color: var(--text-muted);
+}
+.search-input:focus-within {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px rgba(197, 27, 42, 0.12);
+}
+.search-input input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-main);
+}
+.search-input input::placeholder {
+  color: var(--text-muted);
+}
+.food-controls select {
+  padding: 12px 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  color: var(--text-main);
+  outline: none;
+}
+.food-controls select:focus {
+  border-color: var(--brand-primary);
+}
+.no-results {
+  color: var(--text-muted);
+  padding: 30px 0;
+  grid-column: 1 / -1;
+}
+.empty-favorites {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-muted);
+}
+.empty-favorites h3 {
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+@media (max-width: 900px) {
+  .food-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+@media (max-width: 480px) {
+  .food-section {
+    padding: 42px 5%;
+  }
+  .food-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+  .food-controls {
+    flex-direction: column;
+  }
+  .search-input, .food-controls select {
+    width: 100%;
+  }
+  .section-heading h2 {
+    font-size: 23px;
+  }
+}

@@ -1,0 +1,79 @@
+.food-card {
+  overflow: hidden;
+  border-radius: 13px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.food-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(197, 27, 42, 0.55);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+.food-poster {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+}
+.food-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+.food-card:hover .food-poster img {
+  transform: scale(1.05);
+}
+.favorite-icon {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  width: 39px;
+  height: 39px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 50%;
+  background: rgba(16, 14, 13, 0.88);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+.favorite-icon:hover, .favorite-icon.active {
+  color: #f04452;
+  background: #fff;
+}
+.favorite-icon:hover {
+  transform: scale(1.08);
+}
+.food-info {
+  padding: 16px;
+}
+.food-info h3 {
+  font-size: 17px;
+  margin-bottom: 7px;
+  color: var(--text-main);
+}
+.food-info p {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+@media (max-width: 900px) {
+  .food-poster {
+    height: 220px;
+  }
+}
+@media (max-width: 480px) {
+  .food-poster {
+    height: 180px;
+  }
+  .food-info {
+    padding: 11px;
+  }
+  .food-info h3 {
+    font-size: 14px;
+  }
+}
