@@ -9,16 +9,6 @@ function matchesQuery(food, query, category) {
   return matchesSearch && matchesCategory;
 }
 
-// var vs let vs const demonstration:
-// - const: categorySet is never reassigned
-// - var:   i is function-scoped, so it survives after the loop
-//          (let would be block-scoped and throw outside the loop)
-// - let:   would work here too, but var makes the function-scope
-//          behavior visible when logging i after the loop
-//
-// Computed ONCE at module load — not on every render.
-// Previously this ran on every keystroke in the search box,
-// because the component re-renders whenever `search` changes.
 const categorySet = new Set();
 for (var i = 0; i < foods.length; i++) {
   categorySet.add(foods[i].category);

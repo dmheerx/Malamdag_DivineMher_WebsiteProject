@@ -1,10 +1,10 @@
 import { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
-import Footer from './components/Footer';
 import Hero from './components/Hero';
 import Home from './pages/Home';
 import Favorites from './pages/Favorites';
 import About from './pages/About';
+import Footer from './components/Footer';
 import FoodModal from './components/FoodModal';
 
 function App() {
@@ -29,11 +29,6 @@ function App() {
     document.body.classList.toggle('light-mode', isLightMode);
   }, [isLightMode]);
 
-  // React declarative update — no manual DOM manipulation.
-  // In plain JS this would need:
-  //   document.querySelector(...).classList.toggle('active')
-  //   + manual re-render of the favorites list
-  // React handles that for us via state + re-render.
   const toggleFavorite = (id) => {
     setFavorites((prev) =>
       prev.includes(id)
